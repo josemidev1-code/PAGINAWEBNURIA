@@ -23,7 +23,7 @@
   <link rel="preload" href="fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261124-ayudas2">
+  <link rel="stylesheet" href="styles.css?v=20261206-cierre">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -143,7 +143,7 @@
           <span class="name-line" aria-hidden="true"><span data-split-name>Cerdá</span></span>
         </h1>
         <p class="hero-role" data-hero="1"><span data-i18n="hero.role">Abogada</span> <span class="hero-role-sep" aria-hidden="true"></span> <span data-i18n="hero.eyebrow">Herencias y sucesiones · Xàtiva</span></p>
-        <p class="hero-claim" data-hero="2"><span data-i18n="hero.t1">Tu herencia,</span> <em class="t-bold" data-i18n="hero.t2">en buenas manos.</em></p>
+        <p class="hero-claim" data-hero="2"><span data-i18n="hero.t1">Tu herencia,</span> <em class="t-bold" data-i18n="hero.t2">con las cosas claras.</em></p>
         <p class="hero-lead" data-hero="3" data-i18n-html="hero.lead">No necesitas saber de trámites para empezar. Me cuentas tu situación y te ayudo a entender qué hacer con tu herencia.</p>
         <p class="hero-lead hero-lead--2" data-hero="3" data-i18n="hero.lead2">Nuria Cerdá · Herencias y sucesiones en Xàtiva.</p>
         <div class="hero-ctas" data-hero="4">
@@ -159,7 +159,10 @@
 
       <figure class="hero-portrait">
         <div class="hp-photo">
-          <!-- FOTO DE NURIA: guárdala como img/nuria-hero.jpg (vertical, 1200×1500 o mayor) y aparecerá aquí sola -->
+          <!-- FOTO DE NURIA: guárdala como img/nuria-hero.jpg (vertical, 1200×1500 o mayor, menos de 300 KB)
+               y quita los signos de comentario de la línea <img> de abajo. Mientras siga comentada, se ve el monograma
+               y el navegador no pide ningún archivo que todavía no existe. -->
+          <!-- <img src="img/nuria-hero.jpg" alt="Nuria Cerdá, abogada de herencias en Xàtiva" width="1200" height="1500" fetchpriority="high" data-optional> -->
           <div class="hp-empty" aria-hidden="true">
             <div class="nc-medallion"><span class="nc-ring"></span><svg viewBox="0 0 120 120"><use href="#mark"/></svg><span class="nc-medallion-label">NURIA CERDÁ · XÀTIVA</span></div>
           </div>
@@ -297,6 +300,11 @@
             <li><svg class="i"><use href="#i-clock"/></svg><span data-i18n="book.hours">Lunes a viernes, de 9 a 18 h · con cita previa</span></li>
           </ul>
           <p class="contact-note" data-i18n="book.parking">Aparcamiento público en la plaza de la Bassa.</p>
+          <!-- Reserva en línea: se muestra sola cuando se rellena BOOKING_URL en main.js -->
+          <div class="booking-online" data-booking-online hidden>
+            <a class="btn btn-silver" data-booking-link href="#cita" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg><span data-i18n="gcal.btn">Ver horas libres y reservar</span></a>
+            <p class="contact-note" data-i18n="gcal.note">Se abre la agenda de Google Calendar en una pestaña nueva.</p>
+          </div>
         </aside>
 
         <form class="booking-form js-mail-form" data-form="booking" novalidate data-reveal>
@@ -429,6 +437,6 @@
     <button class="btn btn-navy btn-sm" type="button" data-close data-i18n="ok.close">Cerrar</button>
   </dialog>
 
-  <script src="main.js?v=20261124-ayudas2" defer></script>
+  <script src="main.js?v=20261206-cierre" defer></script>
 </body>
 </html>

@@ -6,6 +6,9 @@
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const EMAIL = 'nuriacerdam@gmail.com';
   const WHATSAPP = '34644643494';
+  // Enlace público de la página de reservas de Google Calendar (https://calendar.app.google/...).
+  // Mientras esté vacío, la web sigue funcionando solo con el formulario de solicitud.
+  const BOOKING_URL = '';
 
   /* ---------------------------------------------------------
      Idiomas. El castellano se lee del propio HTML; aquí solo
@@ -50,7 +53,9 @@
       "docs.count": "{n} de {total} listos"
     },
     va: {
-      'ok.wa': 'S’ha obert WhatsApp amb la sol·licitud ja preparada. Només has de prémer «Enviar». Et respondré en un màxim de 24 hores.'
+      'ok.wa': 'S’ha obert WhatsApp amb la sol·licitud ja preparada. Només has de prémer «Enviar». Et respondré en un màxim de 24 hores.',
+      'gcal.btn': 'Veure hores lliures i reservar',
+      'gcal.note': 'S’obri l’agenda de Google Calendar en una pestanya nova.'
     }
   };
   const VA = {
@@ -477,7 +482,9 @@
       "sum.ext2": "The standard deadline has passed. If you requested an extension, you have until <strong>{d}</strong>. If not, you can still file with a surcharge: the sooner, the smaller.",
       "sum.late": "The deadlines have passed, but you can still file with a surcharge. The sooner it is done, the smaller it will be.",
       "sum.future": "The date cannot be later than today.",
-      "docs.count": "{n} of {total} ready"
+      "docs.count": "{n} of {total} ready",
+      "gcal.btn": "See available times and book",
+      "gcal.note": "Google Calendar opens in a new tab."
   };
 
 
@@ -568,6 +575,16 @@
     img.addEventListener('error', () => img.remove());
     if (img.complete) { if (img.naturalWidth > 0) ok(); else img.remove(); }
   });
+
+  /* ---------------------------------------------------------
+     Reserva en línea con Google Calendar: solo aparece si hay
+     un enlace https válido en BOOKING_URL.
+     --------------------------------------------------------- */
+  const bookingOnline = document.querySelector('[data-booking-online]');
+  if (bookingOnline && /^https:\/\/\S+$/.test(BOOKING_URL)) {
+    bookingOnline.querySelector('[data-booking-link]').href = BOOKING_URL;
+    bookingOnline.hidden = false;
+  }
 
   /* ---------------------------------------------------------
      Mapa del despacho: no se conecta con Google hasta que se pulsa
