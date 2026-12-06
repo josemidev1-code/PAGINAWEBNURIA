@@ -395,6 +395,10 @@ body::after {
 @media (hover: hover) and (pointer: fine) { .contact-list a:hover { border-color: rgba(255, 255, 255, 0.6); } }
 .contact-note { margin-top: 20px; font-size: 0.9375rem; color: var(--on-dark-soft); }
 .booking-online { margin-top: 28px; }
+.about-cta { margin-top: 28px; }
+.form-reassure { margin-top: 14px; max-width: 60ch; }
+.docs-cta { align-self: flex-start; margin-top: 12px; }
+.printing-docs .docs-cta { display: none; }
 .booking-online[hidden] { display: none; }
 
 /* el formulario va sobre papel blanco */
