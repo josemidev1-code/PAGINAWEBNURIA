@@ -28,27 +28,16 @@
       'mail.name': 'Nombre',
       'mail.phone': 'Teléfono',
       'ok.wa': 'Se ha abierto WhatsApp con la solicitud ya preparada. Solo tienes que pulsar «Enviar». Te responderé en un máximo de 24 horas.',
-      "dl.will.t": "Certificado de últimas voluntades",
-      "dl.will.d": "Dice si hay testamento y ante qué notario se firmó.",
-      "dl.ext.t": "Último día para pedir la prórroga",
-      "dl.ext.d": "Alarga seis meses más el plazo del impuesto, con intereses.",
-      "dl.isd.t": "Impuesto de sucesiones y plusvalía",
-      "dl.isd.d": "Fin del plazo general de seis meses para presentarlos.",
-      "dl.isdx.t": "Plazo con prórroga",
-      "dl.isdx.d": "Solo si la pediste a tiempo.",
-      "st.from": "Podrás pedirlo desde este día",
-      "st.ready": "Ya puedes pedirlo",
+      "dl.isd.t": "Impuesto de sucesiones",
+      "dl.isd.d": "Último día del plazo general de seis meses para presentarlo.",
       "st.left": "Quedan {n} días",
       "st.left1": "Queda 1 día",
       "st.today": "Vence hoy",
       "st.over": "Vencido",
-      "st.closed": "Ya no se puede pedir",
       "sum.ok": "Te quedan <strong>{n} días</strong> para presentar el impuesto.",
       "sum.ok1": "Te queda <strong>1 día</strong> para presentar el impuesto.",
       "sum.today": "<strong>Hoy</strong> es el último día para presentar el impuesto.",
-      "sum.ext": " Aún estás a tiempo de pedir la prórroga.",
-      "sum.ext2": "El plazo general ha pasado. Si pediste la prórroga, tienes hasta el <strong>{d}</strong>. Si no, aún puedes presentarlo con recargo: cuanto antes, menor.",
-      "sum.late": "Los plazos han vencido, pero todavía puedes presentarlo con recargo. Cuanto antes se haga, menor será.",
+      "sum.late": "El plazo general de seis meses ya ha terminado. Cuéntame tu caso y vemos cómo presentarlo cuanto antes.",
       "sum.future": "La fecha no puede ser posterior a hoy.",
       "docs.count": "{n} de {total} listos"
     },
@@ -230,12 +219,12 @@
       "hero.role": "Advocada",
       "hero.c3": "Et responc en 24 h",
       "tools.title": "Dues ajudes per a <em>començar amb calma</em>",
-      "tools.lead": "Abans de telefonar-me, pots veure els teus terminis i reunir els papers. Sense compromís i sense donar-me les teues dades.",
+      "tools.lead": "Abans de telefonar-me, pots consultar el termini de l’impost i reunir els papers. Sense compromís i sense donar-me les teues dades.",
       "calc.t": "Fins quan tinc?",
-      "calc.d": "Posa la data de la defunció i et dic quins terminis tens per a l’impost de successions i els primers tràmits.",
+      "calc.d": "Posa la data de la defunció i et dic fins a quin dia tens per a presentar l’impost de successions.",
       "calc.label": "Data de la defunció",
-      "calc.empty": "Els teus terminis apareixeran ací.",
-      "calc.note": "Càlcul orientatiu. Si l’últim dia cau en cap de setmana o festiu, el termini passa al següent dia hàbil. El teu cas concret el revisem en la consulta.",
+      "calc.empty": "El teu termini apareixerà ací.",
+      "calc.note": "Càlcul orientatiu: sis mesos des de la defunció. Si l’últim dia cau en cap de setmana o festiu, el termini passa al següent dia hàbil. El teu cas concret el revisem en la consulta.",
       "calc.cta": "Vull que ho revises tu",
       "docs.t": "Què portar a la primera cita",
       "docs.d": "Marca el que ja tens. La llista es queda guardada en aquest dispositiu i la pots imprimir.",
@@ -254,27 +243,16 @@
       "docs.9": "Deutes pendents: préstecs, hipoteca o targetes",
       "docs.relax": "<strong>Et falta alguna cosa?</strong> No passa res. Porta el que tingues i la resta la demane jo.",
       "docs.print": "Imprimir la llista",
-      "dl.will.t": "Certificat d’últimes voluntats",
-      "dl.will.d": "Diu si hi ha testament i davant de quin notari es va signar.",
-      "dl.ext.t": "Últim dia per a demanar la pròrroga",
-      "dl.ext.d": "Allarga sis mesos més el termini de l’impost, amb interessos.",
-      "dl.isd.t": "Impost de successions i plusvàlua",
-      "dl.isd.d": "Fi del termini general de sis mesos per a presentar-los.",
-      "dl.isdx.t": "Termini amb pròrroga",
-      "dl.isdx.d": "Només si la vas demanar a temps.",
-      "st.from": "El podràs demanar des d’aquest dia",
-      "st.ready": "Ja el pots demanar",
+      "dl.isd.t": "Impost de successions",
+      "dl.isd.d": "Últim dia del termini general de sis mesos per a presentar-lo.",
       "st.left": "Queden {n} dies",
       "st.left1": "Queda 1 dia",
       "st.today": "Venç hui",
       "st.over": "Vençut",
-      "st.closed": "Ja no es pot demanar",
       "sum.ok": "Et queden <strong>{n} dies</strong> per a presentar l’impost.",
       "sum.ok1": "Et queda <strong>1 dia</strong> per a presentar l’impost.",
       "sum.today": "<strong>Hui</strong> és l’últim dia per a presentar l’impost.",
-      "sum.ext": " Encara estàs a temps de demanar la pròrroga.",
-      "sum.ext2": "El termini general ha passat. Si vas demanar la pròrroga, tens fins al <strong>{d}</strong>. Si no, encara pots presentar-lo amb recàrrec: com més prompte, menor.",
-      "sum.late": "Els terminis han vençut, però encara pots presentar-lo amb recàrrec. Com més prompte es faça, menor serà.",
+      "sum.late": "El termini general de sis mesos ja ha acabat. Conta’m el teu cas i veiem com presentar-lo com més prompte millor.",
       "sum.future": "La data no pot ser posterior a hui.",
       "docs.count": "{n} de {total} preparats"
   };
@@ -436,12 +414,12 @@
       "hero.role": "Lawyer",
       "hero.c3": "Reply within 24 h",
       "tools.title": "Two tools to <em>start with peace of mind</em>",
-      "tools.lead": "Before you call me, you can check your deadlines and gather your paperwork. No commitment, and no personal details needed.",
+      "tools.lead": "Before you call me, you can check your inheritance tax deadline and gather your paperwork. No commitment, and no personal details needed.",
       "calc.t": "How long do I have?",
-      "calc.d": "Enter the date of death and I’ll show you the deadlines for inheritance tax and the first formalities.",
+      "calc.d": "Enter the date of death and I’ll show you the last day to file inheritance tax.",
       "calc.label": "Date of death",
-      "calc.empty": "Your deadlines will appear here.",
-      "calc.note": "An estimate only. If the last day falls on a weekend or public holiday, the deadline moves to the next working day. We confirm your case at the consultation.",
+      "calc.empty": "Your deadline will appear here.",
+      "calc.note": "An estimate only: six months from the date of death. If the last day falls on a weekend or public holiday, the deadline moves to the next working day. We confirm your case at the consultation.",
       "calc.cta": "I’d like you to check it",
       "docs.t": "What to bring to our first meeting",
       "docs.d": "Tick what you already have. The list is saved on this device and you can print it.",
@@ -460,27 +438,16 @@
       "docs.9": "Outstanding debts: loans, mortgage or cards",
       "docs.relax": "<strong>Missing something?</strong> Don’t worry. Bring what you have and I’ll request the rest.",
       "docs.print": "Print the list",
-      "dl.will.t": "Certificate of last wills",
-      "dl.will.d": "Shows whether there is a will and before which notary it was signed.",
-      "dl.ext.t": "Last day to request an extension",
-      "dl.ext.d": "Extends the tax deadline by six more months, with interest.",
-      "dl.isd.t": "Inheritance tax and municipal capital gains tax",
-      "dl.isd.d": "End of the standard six-month period to file both.",
-      "dl.isdx.t": "Deadline with extension",
-      "dl.isdx.d": "Only if you requested it in time.",
-      "st.from": "You can request it from this day",
-      "st.ready": "You can request it now",
+      "dl.isd.t": "Inheritance tax",
+      "dl.isd.d": "Last day of the standard six-month period to file it.",
       "st.left": "{n} days left",
       "st.left1": "1 day left",
       "st.today": "Due today",
       "st.over": "Expired",
-      "st.closed": "No longer possible",
       "sum.ok": "You have <strong>{n} days</strong> left to file the tax.",
       "sum.ok1": "You have <strong>1 day</strong> left to file the tax.",
       "sum.today": "<strong>Today</strong> is the last day to file the tax.",
-      "sum.ext": " You can still request an extension.",
-      "sum.ext2": "The standard deadline has passed. If you requested an extension, you have until <strong>{d}</strong>. If not, you can still file with a surcharge: the sooner, the smaller.",
-      "sum.late": "The deadlines have passed, but you can still file with a surcharge. The sooner it is done, the smaller it will be.",
+      "sum.late": "The standard six-month deadline has passed. Tell me about your case and we’ll look at how to file it as soon as possible.",
       "sum.future": "The date cannot be later than today.",
       "docs.count": "{n} of {total} ready",
       "gcal.btn": "See available times and book",
@@ -615,7 +582,7 @@
   const bookingEnd = new Date(today); bookingEnd.setFullYear(bookingEnd.getFullYear() + 1);
   let selectedDate = null;
   let selectedTime = null;
-  const sameDay = (a, b) => a && b && a.getTime() === b.getTime();
+  const sameDay = (a, b) => !!(a && b && a.getTime() === b.getTime());
 
   // Festivos de la Comunitat Valenciana (DOGV) y locales de Xàtiva.
   // Hay que añadir los de cada año nuevo; los locales de 2027 aún no están publicados.
@@ -827,11 +794,6 @@
     while (isWeekend(r)) r.setDate(r.getDate() + 1);
     return r;
   }
-  function addWorkdays(d, n) {
-    const r = new Date(d);
-    while (n > 0) { r.setDate(r.getDate() + 1); if (!isWeekend(r)) n--; }
-    return r;
-  }
   const daysTo = (d) => Math.round((d - today) / 86400000);
   const longDate = (d) => new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', year: 'numeric' }).format(d);
   const leftText = (n) => (n === 0 ? t('st.today') : n === 1 ? t('st.left1') : fill(t('st.left'), { n }));
@@ -855,40 +817,19 @@
     }
     deathDate = death;
 
-    const items = [
-      { key: 'will', date: addWorkdays(death, 15), from: true },
-      { key: 'ext', date: nextWorkday(addMonths(death, 5)), closed: true },
-      { key: 'isd', date: nextWorkday(addMonths(death, 6)) },
-      { key: 'isdx', date: nextWorkday(addMonths(death, 12)) }
-    ];
-    const [, ext, isd, isdx] = items.map((it) => daysTo(it.date));
-
-    let sum;
-    let late = false;
-    if (isd >= 0) {
-      sum = isd === 0 ? t('sum.today') : isd === 1 ? t('sum.ok1') : fill(t('sum.ok'), { n: isd });
-      if (ext >= 0) sum += t('sum.ext');
-    } else if (isdx >= 0) {
-      sum = fill(t('sum.ext2'), { d: longDate(items[3].date) });
-      late = true;
-    } else {
-      sum = t('sum.late');
-      late = true;
-    }
+    // Un único plazo: impuesto de sucesiones, seis meses desde el fallecimiento
+    // (art. 67 del Reglamento del ISD); si acaba en día inhábil, pasa al siguiente hábil.
+    const items = [{ key: 'isd', date: nextWorkday(addMonths(death, 6)) }];
+    const isd = daysTo(items[0].date);
+    const late = isd < 0;
+    const sum = late ? t('sum.late') : isd === 0 ? t('sum.today') : isd === 1 ? t('sum.ok1') : fill(t('sum.ok'), { n: isd });
 
     const loc = locale();
     const mon = new Intl.DateTimeFormat(loc, { month: 'short' });
     const rows = items.map((it, i) => {
       const n = daysTo(it.date);
-      let cls = '';
-      let st;
-      if (it.from) {
-        if (n <= 0) { cls = 'is-ready'; st = t('st.ready'); } else st = t('st.from');
-      } else if (n < 0) {
-        cls = 'is-past is-late'; st = t(it.closed ? 'st.closed' : 'st.over');
-      } else {
-        cls = n <= 30 ? 'is-soon' : ''; st = leftText(n);
-      }
+      const cls = n < 0 ? 'is-past is-late' : n <= 30 ? 'is-soon' : '';
+      const st = n < 0 ? t('st.over') : leftText(n);
       const month = mon.format(it.date).replace('.', '').replace(/^de /, '');
       return `<li class="dl ${cls}" style="--i:${i + 1}">
         <time class="dl-date" datetime="${toISO(it.date)}" title="${longDate(it.date)}"><b>${it.date.getDate()}</b><span>${month} ${it.date.getFullYear()}</span></time>
@@ -906,7 +847,7 @@
     // "Quiero que lo revises tú" deja preparado el formulario de cita
     dlCta.addEventListener('click', () => {
       const sel = document.getElementById('b-topic');
-      if (sel) sel.value = 'Impuesto de sucesiones';
+      if (sel) sel.value = 'Herencias y sucesiones';
       const msg = document.getElementById('b-msg');
       if (msg && !msg.value.trim() && deathDate) msg.value = `${t('calc.label')}: ${longDate(deathDate)}`;
     });

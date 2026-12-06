@@ -23,7 +23,7 @@
   <link rel="preload" href="fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261206-cierre">
+  <link rel="stylesheet" href="styles.css?v=20261206-cierre2">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -145,7 +145,7 @@
         <header class="head" data-reveal>
           <h2 class="section-title" data-i18n-html="tools.title">Dos ayudas para <em>empezar con calma</em></h2>
           <svg class="ornament" aria-hidden="true"><use href="index.html#ornament"/></svg>
-          <p class="lead" data-i18n="tools.lead">Antes de llamarme, puedes ver tus plazos y reunir los papeles. Sin compromiso y sin darme tus datos.</p>
+          <p class="lead" data-i18n="tools.lead">Antes de llamarme, puedes consultar el plazo del impuesto y reunir los papeles. Sin compromiso y sin darme tus datos.</p>
         </header>
 
         <div class="tools-grid">
@@ -155,7 +155,7 @@
               <span class="tool-ic" aria-hidden="true"><svg class="i"><use href="#i-hourglass"/></svg></span>
               <div>
                 <h3 data-i18n="calc.t">¿Hasta cuándo tengo?</h3>
-                <p data-i18n="calc.d">Pon la fecha del fallecimiento y te digo qué plazos tienes para el impuesto de sucesiones y los primeros trámites.</p>
+                <p data-i18n="calc.d">Pon la fecha del fallecimiento y te digo hasta qué día tienes para presentar el impuesto de sucesiones.</p>
               </div>
             </header>
             <div class="field field--date">
@@ -163,9 +163,9 @@
               <label for="d-date" data-i18n="calc.label">Fecha del fallecimiento</label>
             </div><button class="btn btn-line date-open" type="button" data-open-date><svg class="i"><use href="#i-cal"/></svg><span data-i18n="new.date">Abrir calendario</span></button><p class="hint" id="date-help" data-i18n="new.dateHelp">Selecciona la fecha o escribe el día, mes y año.</p>
             <div class="dl-out" id="dl-out" aria-live="polite">
-              <p class="dl-empty"><svg class="i"><use href="#i-cal"/></svg><span data-i18n="calc.empty">Tus plazos aparecerán aquí.</span></p>
+              <p class="dl-empty"><svg class="i"><use href="#i-cal"/></svg><span data-i18n="calc.empty">Tu plazo aparecerá aquí.</span></p>
             </div>
-            <p class="hint dl-note" data-i18n="calc.note">Cálculo orientativo. Si el último día cae en fin de semana o festivo, el plazo pasa al siguiente día hábil. Tu caso concreto lo revisamos en la consulta.</p>
+            <p class="hint dl-note" data-i18n="calc.note">Cálculo orientativo: seis meses desde el fallecimiento. Si el último día cae en fin de semana o festivo, el plazo pasa al siguiente día hábil. Tu caso concreto lo revisamos en la consulta.</p>
             <a class="btn btn-navy dl-cta" href="index.html#cita" id="dl-cta" hidden><span data-i18n="calc.cta">Quiero que lo revises tú</span><svg class="i"><use href="#i-arrow"/></svg></a>
           </article>
 
@@ -231,6 +231,6 @@
     <button class="btn btn-navy btn-sm" type="button" data-close data-i18n="ok.close">Cerrar</button>
   </dialog>
 
-  <script src="main.js?v=20261206-cierre" defer></script>
+  <script src="main.js?v=20261206-cierre2" defer></script>
 </body>
 </html>
