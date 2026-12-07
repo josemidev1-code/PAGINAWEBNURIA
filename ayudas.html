@@ -23,7 +23,7 @@
   <link rel="preload" href="fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261206-cierre3">
+  <link rel="stylesheet" href="styles.css?v=20261207-whatsapp">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -35,7 +35,6 @@
     "email": "nuriacerdam@gmail.com",
     "address": { "@type": "PostalAddress", "streetAddress": "Plaça Espanyoleto, 2", "postalCode": "46800", "addressLocality": "Xàtiva", "addressRegion": "Valencia", "addressCountry": "ES" },
     "areaServed": "Xàtiva y la Costera",
-    "openingHours": "Mo-Fr 09:00-18:00",
     "knowsLanguage": ["es", "ca", "en"]
   }
   </script>
@@ -117,7 +116,7 @@
           <button class="lang-btn" type="button" data-lang="en" aria-pressed="false">EN</button>
           <span class="lang-thumb" aria-hidden="true"></span>
         </div>
-        <a class="btn btn-cta btn-sm header-cta" href="index.html#cita" data-i18n="cta.book">Pedir cita</a>
+        <a class="btn btn-cta btn-sm header-cta" href="https://wa.me/34644643494?text=Hola%2C%20Nuria.%20Me%20gustar%C3%ADa%20solicitar%20una%20cita%20para%20una%20consulta%20jur%C3%ADdica.%20Gracias." data-wa-appointment target="_blank" rel="noopener" data-i18n="cta.book">Solicitar cita previa</a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
           <span class="sr-only" data-i18n="menu">Menú</span><span class="burger" aria-hidden="true"><span></span><span></span></span>
         </button>
@@ -134,7 +133,7 @@
         <li><a href="index.html#preguntas" data-i18n="nav.faq">Preguntas</a></li>
         <li><a href="index.html#cita" data-i18n="nav.contact">Contacto</a></li>
       </ul>
-      <a class="btn btn-navy" href="index.html#cita" data-i18n="cta.book">Pedir cita</a>
+      <a class="btn btn-navy" href="https://wa.me/34644643494?text=Hola%2C%20Nuria.%20Me%20gustar%C3%ADa%20solicitar%20una%20cita%20para%20una%20consulta%20jur%C3%ADdica.%20Gracias." data-wa-appointment target="_blank" rel="noopener" data-i18n="cta.book">Solicitar cita previa</a>
       <a class="mobile-menu-phone" href="tel:+34644643494"><svg class="i"><use href="#i-phone"/></svg>644 643 494</a>
     </div>
   </header>
@@ -219,19 +218,12 @@
   <!-- Barra fija en móvil -->
   <nav class="mobile-bar" aria-label="Contacto rápido">
     <a href="tel:+34644643494"><svg class="i"><use href="#i-phone"/></svg><span data-i18n="bar.call">Llamar</span></a>
-    <a href="https://wa.me/34644643494" target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>WhatsApp</a>
-    <a href="index.html#cita" class="is-main"><svg class="i"><use href="#i-cal"/></svg><span data-i18n="cta.book">Pedir cita</span></a>
+    <a href="https://wa.me/34644643494?text=Hola%2C%20Nuria.%20Me%20gustar%C3%ADa%20solicitar%20una%20cita%20para%20una%20consulta%20jur%C3%ADdica.%20Gracias." data-wa-appointment target="_blank" rel="noopener"><svg class="i"><use href="#i-wa"/></svg>WhatsApp</a>
+    <a href="https://wa.me/34644643494?text=Hola%2C%20Nuria.%20Me%20gustar%C3%ADa%20solicitar%20una%20cita%20para%20una%20consulta%20jur%C3%ADdica.%20Gracias." data-wa-appointment target="_blank" rel="noopener" class="is-main"><svg class="i"><use href="#i-wa"/></svg><span data-i18n="cta.book">Solicitar cita previa</span></a>
   </nav>
 
-  <!-- Confirmación tras enviar -->
-  <dialog class="modal" id="thanks" aria-labelledby="thanks-t">
-    <button class="modal-close" type="button" data-close aria-label="Cerrar"><svg class="i"><use href="#i-close"/></svg></button>
-    <h2 id="thanks-t" class="modal-title" data-i18n="ok.title">Gracias por tu mensaje</h2>
-    <p data-i18n="ok.mail">Se ha abierto tu correo con la solicitud ya preparada. Solo tienes que pulsar «Enviar». Te responderé en un máximo de 24 horas.</p>
-    <svg class="ornament" aria-hidden="true"><use href="index.html#ornament"/></svg>
-    <button class="btn btn-navy btn-sm" type="button" data-close data-i18n="ok.close">Cerrar</button>
-  </dialog>
+  <a class="wa-float" href="https://wa.me/34644643494?text=Hola%2C%20Nuria.%20Me%20gustar%C3%ADa%20solicitar%20una%20cita%20para%20una%20consulta%20jur%C3%ADdica.%20Gracias." data-wa-appointment target="_blank" rel="noopener" aria-label="Solicitar cita previa por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-wa"/></svg></a>
 
-  <script src="main.js?v=20261206-cierre3" defer></script>
+  <script src="main.js?v=20261207-whatsapp" defer></script>
 </body>
 </html>
