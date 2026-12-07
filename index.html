@@ -28,21 +28,136 @@
   <link rel="stylesheet" href="styles.css?v=20261207-wa2">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "LegalService",
-    "name": "Nuria Cerdá · Abogada",
-    "url": "https://nuriacerdaabogada.es/",
-    "image": "https://nuriacerdaabogada.es/img/fachada-despacho.jpg",
-    "logo": "https://nuriacerdaabogada.es/favicon.svg",
-    "description": "Abogada de herencias, testamentos y sucesiones en Xàtiva.",
-    "telephone": "+34644643494",
-    "email": "nuriacerdam@gmail.com",
-    "address": { "@type": "PostalAddress", "streetAddress": "Plaça Espanyoleto, 2", "postalCode": "46800", "addressLocality": "Xàtiva", "addressRegion": "Valencia", "addressCountry": "ES" },
-    "areaServed": [{ "@type": "City", "name": "Xàtiva" }, { "@type": "AdministrativeArea", "name": "La Costera" }, { "@type": "AdministrativeArea", "name": "Provincia de Valencia" }],
-    "knowsAbout": ["Herencias", "Testamentos", "Impuesto de sucesiones", "Conflictos entre herederos", "Inmuebles heredados"],
-    "knowsLanguage": ["es", "ca", "en"]
-  }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LegalService",
+      "@id": "https://nuriacerdaabogada.es/#despacho",
+      "name": "Nuria Cerdá Abogada",
+      "alternateName": "Nuria Cerdá · Abogada de herencias en Xàtiva",
+      "url": "https://nuriacerdaabogada.es/",
+      "image": "https://nuriacerdaabogada.es/img/fachada-despacho.jpg",
+      "logo": "https://nuriacerdaabogada.es/favicon.svg",
+      "description": "Abogada de herencias, testamentos, impuesto de sucesiones y conflictos entre herederos en Xàtiva (Valencia). Atención con cita previa, en el despacho o a distancia, en castellano, valenciano e inglés.",
+      "telephone": "+34644643494",
+      "email": "nuriacerdam@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Plaça Espanyoleto, 2",
+        "postalCode": "46800",
+        "addressLocality": "Xàtiva",
+        "addressRegion": "Valencia",
+        "addressCountry": "ES"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 38.98788,
+        "longitude": -0.52405
+      },
+      "hasMap": "https://www.google.com/maps/search/?api=1&query=Nuria%20Cerd%C3%A1%20Abogada%20X%C3%A0tiva",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Xàtiva"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "La Costera"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Provincia de Valencia"
+        }
+      ],
+      "knowsAbout": [
+        "Herencias",
+        "Sucesiones",
+        "Testamentos",
+        "Impuesto de sucesiones",
+        "Conflictos entre herederos",
+        "Inmuebles heredados"
+      ],
+      "knowsLanguage": [
+        "es",
+        "ca",
+        "en"
+      ],
+      "founder": {
+        "@id": "https://nuriacerdaabogada.es/#nuria"
+      },
+      "potentialAction": {
+        "@type": "ReserveAction",
+        "name": "Solicitar cita previa por WhatsApp",
+        "target": "https://wa.me/34644643494"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://nuriacerdaabogada.es/#nuria",
+      "name": "Nuria Cerdá",
+      "jobTitle": "Abogada",
+      "url": "https://nuriacerdaabogada.es/",
+      "worksFor": {
+        "@id": "https://nuriacerdaabogada.es/#despacho"
+      },
+      "memberOf": {
+        "@type": "Organization",
+        "name": "Colegio de la Abogacía de Valencia (ICAV)"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Colegiación",
+        "name": "Colegiada nº 19255 del ICAV"
+      },
+      "knowsLanguage": [
+        "es",
+        "ca",
+        "en"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://nuriacerdaabogada.es/#web",
+      "url": "https://nuriacerdaabogada.es/",
+      "name": "Nuria Cerdá Abogada",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://nuriacerdaabogada.es/#despacho"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://nuriacerdaabogada.es/#preguntas",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Necesito tener todos los documentos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Trae lo que tengas y revisamos juntos qué falta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Mi hermano vive en la casa heredada y no quiere vender.",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nadie está obligado a compartir una herencia para siempre: cualquier heredero puede pedir que se reparta. Antes de llegar a juicio busco un acuerdo: vender, comprarle su parte o pactar un alquiler."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La primera consulta tiene coste?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Te indicaré su precio al confirmar la cita, antes de reunirnos. El trabajo posterior se presupuesta por escrito."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 <body>
