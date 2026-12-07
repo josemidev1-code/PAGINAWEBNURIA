@@ -23,7 +23,7 @@
   <link rel="preload" href="fonts/italiana.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/bodoni-moda-italic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261124-ayudas2">
+  <link rel="stylesheet" href="styles.css?v=20261206-cierre3">
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
   {
@@ -143,9 +143,9 @@
           <span class="name-line" aria-hidden="true"><span data-split-name>Cerdá</span></span>
         </h1>
         <p class="hero-role" data-hero="1"><span data-i18n="hero.role">Abogada</span> <span class="hero-role-sep" aria-hidden="true"></span> <span data-i18n="hero.eyebrow">Herencias y sucesiones · Xàtiva</span></p>
-        <p class="hero-claim" data-hero="2"><span data-i18n="hero.t1">Tu herencia,</span> <em class="t-bold" data-i18n="hero.t2">en buenas manos.</em></p>
+        <p class="hero-claim" data-hero="2"><span data-i18n="hero.t1">Tu herencia,</span> <em class="t-bold" data-i18n="hero.t2">con las cosas claras.</em></p>
         <p class="hero-lead" data-hero="3" data-i18n-html="hero.lead">No necesitas saber de trámites para empezar. Me cuentas tu situación y te ayudo a entender qué hacer con tu herencia.</p>
-        <p class="hero-lead hero-lead--2" data-hero="3" data-i18n="hero.lead2">Nuria Cerdá · Herencias y sucesiones en Xàtiva.</p>
+        <p class="hero-lead hero-lead--2" data-hero="3" data-i18n="hero.lead2">En el despacho de Xàtiva o a distancia, siempre con cita previa.</p>
         <div class="hero-ctas" data-hero="4">
           <a class="btn btn-silver" href="#cita"><span data-i18n="cta.talk">Pedir mi primera cita</span><svg class="i"><use href="#i-arrow"/></svg></a>
           <a class="btn btn-ghost" href="tel:+34644643494"><svg class="i"><use href="#i-phone"/></svg>644 643 494</a>
@@ -159,7 +159,10 @@
 
       <figure class="hero-portrait">
         <div class="hp-photo">
-          <!-- FOTO DE NURIA: guárdala como img/nuria-hero.jpg (vertical, 1200×1500 o mayor) y aparecerá aquí sola -->
+          <!-- FOTO DE NURIA: guárdala como img/nuria-hero.jpg (vertical, 1200×1500 o mayor, menos de 300 KB)
+               y quita los signos de comentario de la línea <img> de abajo. Mientras siga comentada, se ve el monograma
+               y el navegador no pide ningún archivo que todavía no existe. -->
+          <!-- <img src="img/nuria-hero.jpg" alt="Nuria Cerdá, abogada de herencias en Xàtiva" width="1200" height="1500" fetchpriority="high" data-optional> -->
           <div class="hp-empty" aria-hidden="true">
             <div class="nc-medallion"><span class="nc-ring"></span><svg viewBox="0 0 120 120"><use href="#mark"/></svg><span class="nc-medallion-label">NURIA CERDÁ · XÀTIVA</span></div>
           </div>
@@ -184,6 +187,7 @@
           <p class="lead" data-i18n="about.p1">Soy Nuria Cerdá, abogada en Xàtiva desde 2020. Llevo personalmente tu caso, de principio a fin.</p>
           <p data-i18n="about.p2">Te explico tus opciones sin tecnicismos y acordamos el trabajo y el presupuesto por escrito antes de empezar.</p>
           <p data-i18n="about.p3">Puedes consultar en el despacho o a distancia.</p>
+          <a class="btn btn-navy about-cta" href="#cita"><span data-i18n="cta.talk">Pedir mi primera cita</span><svg class="i"><use href="#i-arrow"/></svg></a>
 
         </div>
       </div>
@@ -206,19 +210,19 @@
             <span class="svc-ic" aria-hidden="true"><svg class="i"><use href="#i-scroll"/></svg></span>
             <h3 data-i18n="s1.t">Herencias y sucesiones</h3>
             <p data-i18n="s1.d">Te ayudo a ordenar los trámites y gestionar la herencia.</p>
-            <a class="svc-link" href="#cita" data-topic="Herencias y sucesiones"><span data-i18n="card.btn">Consultar</span><svg class="i"><use href="#i-arrow"/></svg></a>
+            <a class="svc-link" href="#cita" data-topic="Herencias y sucesiones"><span data-i18n="card.btn">Consultar mi caso</span><svg class="i"><use href="#i-arrow"/></svg></a>
           </li>
           <li class="svc" data-reveal>
             <span class="svc-ic" aria-hidden="true"><svg class="i"><use href="#i-quill"/></svg></span>
             <h3 data-i18n="s2.t">Testamentos</h3>
             <p data-i18n="s2.d">Revisamos cómo dejar tus decisiones por escrito.</p>
-            <a class="svc-link" href="#cita" data-topic="Testamentos"><span data-i18n="card.btn">Consultar</span><svg class="i"><use href="#i-arrow"/></svg></a>
+            <a class="svc-link" href="#cita" data-topic="Testamentos"><span data-i18n="card.btn">Consultar mi caso</span><svg class="i"><use href="#i-arrow"/></svg></a>
           </li>
           <li class="svc" data-reveal>
             <span class="svc-ic" aria-hidden="true"><svg class="i"><use href="#i-balance"/></svg></span>
             <h3 data-i18n="s3.t">Conflictos entre herederos</h3>
             <p data-i18n="s3.d">Estudiamos las opciones para el reparto y buscamos un acuerdo.</p>
-            <a class="svc-link" href="#cita" data-topic="Conflictos entre herederos"><span data-i18n="card.btn">Consultar</span><svg class="i"><use href="#i-arrow"/></svg></a>
+            <a class="svc-link" href="#cita" data-topic="Conflictos entre herederos"><span data-i18n="card.btn">Consultar mi caso</span><svg class="i"><use href="#i-arrow"/></svg></a>
           </li>
 
 
@@ -237,7 +241,7 @@
           <h2 class="section-title" data-i18n-html="method.title">Empezar es <em>sencillo</em></h2>
           <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
           <p class="lead" data-i18n="method.lead">Estos son los primeros pasos.</p>
-          <a class="btn btn-navy" href="#cita"><span data-i18n="cta.consult">Pedir mi primera consulta</span><svg class="i"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-navy" href="#cita"><span data-i18n="cta.consult">Pedir mi primera cita</span><svg class="i"><use href="#i-arrow"/></svg></a>
         </header>
 
         <div class="steps-wrap">
@@ -268,7 +272,7 @@
         <div class="faq-list" data-reveal>
           <details class="qa"><summary><span data-i18n="conversion.documents">¿Necesito tener todos los documentos?</span><svg class="i"><use href="#i-plus"/></svg></summary><div class="qa-body"><p data-i18n="conversion.documentsAnswer">No. Trae lo que tengas y revisamos juntos qué falta.</p></div></details>
 <details class="qa"><summary><span data-i18n="q10">Mi hermano vive en la casa heredada y no quiere vender.</span><svg class="i"><use href="#i-plus"/></svg></summary><div class="qa-body"><p data-i18n="a10">Nadie está obligado a compartir una herencia para siempre: cualquier heredero puede pedir que se reparta. Antes de llegar a juicio busco un acuerdo: vender, comprarle su parte o pactar un alquiler.</p></div></details>
-<details class="qa"><summary><span data-i18n="q6">¿La primera consulta tiene coste?</span><svg class="i"><use href="#i-plus"/></svg></summary><div class="qa-body"><p data-i18n="a6">Sí. Te indicaré su precio al confirmar la cita, antes de reunirnos. El trabajo posterior se presupuesta por escrito.</p></div></details><p class="secondary-tools"><a href="ayudas.html" data-i18n="conversion.tools">Ver calculadora de plazos y lista de documentos</a></p>
+<details class="qa"><summary><span data-i18n="q6">¿La primera consulta tiene coste?</span><svg class="i"><use href="#i-plus"/></svg></summary><div class="qa-body"><p data-i18n="a6">Sí. Te indicaré su precio al confirmar la cita, antes de reunirnos. El trabajo posterior se presupuesta por escrito.</p></div></details><p class="secondary-tools"><a href="ayudas.html" data-i18n="conversion.tools">Consultar el plazo del impuesto y la lista de documentos</a></p>
 
 
 
@@ -288,7 +292,7 @@
         <aside class="contact-card" data-reveal>
           <h2 class="section-title" data-i18n-html="book.title">Pide tu <em>primera cita</em></h2>
           <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
-          <p class="lead" data-i18n="book.lead">Indica el día y la hora que prefieres. Te confirmaré la disponibilidad y el precio de la consulta.</p>
+          <p class="lead" data-i18n="book.lead">Elige el día y la hora que prefieras. Te respondo en un máximo de 24 horas para confirmar la cita y el precio de la consulta.</p>
           <ul class="contact-list">
             <li><svg class="i"><use href="#i-phone"/></svg><a href="tel:+34644643494">644 643 494</a></li>
             <li><svg class="i"><use href="#i-wa"/></svg><a href="https://wa.me/34644643494" target="_blank" rel="noopener">WhatsApp</a></li>
@@ -297,6 +301,11 @@
             <li><svg class="i"><use href="#i-clock"/></svg><span data-i18n="book.hours">Lunes a viernes, de 9 a 18 h · con cita previa</span></li>
           </ul>
           <p class="contact-note" data-i18n="book.parking">Aparcamiento público en la plaza de la Bassa.</p>
+          <!-- Reserva en línea: se muestra sola cuando se rellena BOOKING_URL en main.js -->
+          <div class="booking-online" data-booking-online hidden>
+            <a class="btn btn-silver" data-booking-link href="#cita" target="_blank" rel="noopener"><svg class="i"><use href="#i-cal"/></svg><span data-i18n="gcal.btn">Ver horas libres y reservar</span></a>
+            <p class="contact-note" data-i18n="gcal.note">Se abre la agenda de Google Calendar en una pestaña nueva.</p>
+          </div>
         </aside>
 
         <form class="booking-form js-mail-form" data-form="booking" novalidate data-reveal>
@@ -320,7 +329,7 @@
               <button class="slot" type="button" aria-pressed="false">17:00</button>
             </div>
             <p class="field-error when-error" id="when-e" data-i18n="err.when">Elige un día y una hora.</p>
-            <p class="booking-summary" data-booking-summary aria-live="polite"></p><p class="hint" data-i18n="book.note">Es una solicitud de cita. La hora queda pendiente de confirmación.</p>
+            <p class="booking-summary" data-booking-summary aria-live="polite"></p>
           </fieldset>
 
           <fieldset class="you">
@@ -332,9 +341,6 @@
                 <option data-i18n="s1.t" value="Herencias y sucesiones">Herencias y sucesiones</option>
                 <option data-i18n="s2.t" value="Testamentos">Testamentos</option>
                 <option data-i18n="s3.t" value="Conflictos entre herederos">Conflictos entre herederos</option>
-                <option data-i18n="s4.t" value="Impuesto de sucesiones">Impuesto de sucesiones</option>
-                <option data-i18n="s5.t" value="Herencias internacionales">Herencias internacionales</option>
-                <option data-i18n="s6.t" value="Gestión y compraventa de inmuebles">Gestión y compraventa de inmuebles</option>
                 <option data-i18n="o.other" value="Otro asunto">Otro asunto</option>
               </select>
               <label for="b-topic" data-i18n="f.topic">Asunto</label>
@@ -350,6 +356,7 @@
               <button class="btn btn-navy" type="submit"><span data-i18n="book.send">Solicitar cita</span><svg class="i"><use href="#i-arrow"/></svg></button>
               <button class="btn btn-line" type="button" data-send="wa"><svg class="i"><use href="#i-wa"/></svg><span data-i18n="book.wa">Enviar por WhatsApp</span></button>
             </div>
+            <p class="hint form-reassure" data-i18n="conv.reassure">Pedir cita no te compromete a nada: antes de reunirnos te confirmo el precio de la consulta. Todo lo que me cuentes está protegido por el secreto profesional.</p>
           </fieldset>
         </form>
       </div>
@@ -361,7 +368,7 @@
         <div class="location-copy" data-reveal>
           <h2 class="section-title" data-i18n-html="loc.title">Dónde <em>me encuentro</em></h2>
           <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
-          <p class="location-brand">Cerdá y Burches</p><p class="office-reference" data-i18n="office.reference">Comparto despacho con Pau, de Burches Consulting, que ofrece asesoramiento fiscal, laboral y contable. Yo atiendo las consultas jurídicas sobre herencias y sucesiones.</p><p class="lead" data-i18n="loc.lead">Te espero en mi despacho de Xàtiva. Ven con cita previa y lo hablamos con calma, sentados y sin prisas.</p>
+          <p class="location-brand">Cerdá y Burchés</p><p class="office-reference" data-i18n="office.reference">Comparto despacho con Pau, de Burches Consulting, que ofrece asesoramiento fiscal, laboral y contable. Yo atiendo las consultas jurídicas sobre herencias y sucesiones.</p><p class="lead" data-i18n="loc.lead">Te espero en mi despacho de Xàtiva. Ven con cita previa y lo hablamos con calma, sentados y sin prisas.</p>
           <dl class="loc-list">
             <div><dt><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span data-i18n="loc.addr">Dirección</span></dt><dd>Plaça Espanyoleto, 2<br>46800 Xàtiva (Valencia)</dd></div>
             <div><dt><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span data-i18n="loc.hours">Horario</span></dt><dd data-i18n="book.hours">Lunes a viernes, de 9 a 18 h · con cita previa</dd></div>
@@ -376,13 +383,13 @@
         <div class="loc-visual" data-reveal>
           <figure class="loc-photo">
             <!-- FOTO DE LA FACHADA: guárdala como img/fachada-despacho.jpg (horizontal, 1200×900) y aparecerá aquí sola -->
-            <img src="img/fachada-despacho.jpg" alt="Fachada del despacho de Nuria Cerdá en la plaza Espanyoleto de Xàtiva" width="1200" height="900" loading="lazy" data-optional>
+            <img src="img/fachada-despacho.jpg?v=20261206" alt="Fachada del despacho Cerdá y Burchés, abogados y asesores, en la Plaça Espanyoleto de Xàtiva" width="1200" height="900" loading="lazy" data-optional>
             <div class="hp-empty" aria-hidden="true">
               <svg class="loc-empty-ic"><use href="#i-home"/></svg>
               <span data-i18n="ph.facade">Aquí irá la foto del despacho</span>
             </div>
           </figure>
-          <p class="facade-caption" data-i18n="new.facade">Fotografía del local con su rotulación anterior. Ahora, Cerdá y Burches.</p>
+          <p class="facade-caption" data-i18n="new.facade">Despacho Cerdá y Burchés, en la Plaça Espanyoleto, 2 de Xàtiva.</p>
           <div class="loc-map" id="loc-map">
             <div class="loc-map-cover">
               <svg class="loc-map-pin" aria-hidden="true"><use href="#i-pin"/></svg>
@@ -429,6 +436,6 @@
     <button class="btn btn-navy btn-sm" type="button" data-close data-i18n="ok.close">Cerrar</button>
   </dialog>
 
-  <script src="main.js?v=20261124-ayudas2" defer></script>
+  <script src="main.js?v=20261206-cierre3" defer></script>
 </body>
 </html>

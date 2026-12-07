@@ -6,6 +6,9 @@
   const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
   const EMAIL = 'nuriacerdam@gmail.com';
   const WHATSAPP = '34644643494';
+  // Enlace público de la página de reservas de Google Calendar (https://calendar.app.google/...).
+  // Mientras esté vacío, la web sigue funcionando solo con el formulario de solicitud.
+  const BOOKING_URL = '';
 
   /* ---------------------------------------------------------
      Idiomas. El castellano se lee del propio HTML; aquí solo
@@ -25,32 +28,23 @@
       'mail.name': 'Nombre',
       'mail.phone': 'Teléfono',
       'ok.wa': 'Se ha abierto WhatsApp con la solicitud ya preparada. Solo tienes que pulsar «Enviar». Te responderé en un máximo de 24 horas.',
-      "dl.will.t": "Certificado de últimas voluntades",
-      "dl.will.d": "Dice si hay testamento y ante qué notario se firmó.",
-      "dl.ext.t": "Último día para pedir la prórroga",
-      "dl.ext.d": "Alarga seis meses más el plazo del impuesto, con intereses.",
-      "dl.isd.t": "Impuesto de sucesiones y plusvalía",
-      "dl.isd.d": "Fin del plazo general de seis meses para presentarlos.",
-      "dl.isdx.t": "Plazo con prórroga",
-      "dl.isdx.d": "Solo si la pediste a tiempo.",
-      "st.from": "Podrás pedirlo desde este día",
-      "st.ready": "Ya puedes pedirlo",
+      "dl.isd.t": "Impuesto de sucesiones",
+      "dl.isd.d": "Último día del plazo general de seis meses para presentarlo.",
       "st.left": "Quedan {n} días",
       "st.left1": "Queda 1 día",
       "st.today": "Vence hoy",
       "st.over": "Vencido",
-      "st.closed": "Ya no se puede pedir",
       "sum.ok": "Te quedan <strong>{n} días</strong> para presentar el impuesto.",
       "sum.ok1": "Te queda <strong>1 día</strong> para presentar el impuesto.",
       "sum.today": "<strong>Hoy</strong> es el último día para presentar el impuesto.",
-      "sum.ext": " Aún estás a tiempo de pedir la prórroga.",
-      "sum.ext2": "El plazo general ha pasado. Si pediste la prórroga, tienes hasta el <strong>{d}</strong>. Si no, aún puedes presentarlo con recargo: cuanto antes, menor.",
-      "sum.late": "Los plazos han vencido, pero todavía puedes presentarlo con recargo. Cuanto antes se haga, menor será.",
+      "sum.late": "El plazo general de seis meses ya ha terminado. Cuéntame tu caso y vemos cómo presentarlo cuanto antes.",
       "sum.future": "La fecha no puede ser posterior a hoy.",
       "docs.count": "{n} de {total} listos"
     },
     va: {
-      'ok.wa': 'S’ha obert WhatsApp amb la sol·licitud ja preparada. Només has de prémer «Enviar». Et respondré en un màxim de 24 hores.'
+      'ok.wa': 'S’ha obert WhatsApp amb la sol·licitud ja preparada. Només has de prémer «Enviar». Et respondré en un màxim de 24 hores.',
+      'gcal.btn': 'Veure hores lliures i reservar',
+      'gcal.note': 'S’obri l’agenda de Google Calendar en una pestanya nova.'
     }
   };
   const VA = {
@@ -225,12 +219,12 @@
       "hero.role": "Advocada",
       "hero.c3": "Et responc en 24 h",
       "tools.title": "Dues ajudes per a <em>començar amb calma</em>",
-      "tools.lead": "Abans de telefonar-me, pots veure els teus terminis i reunir els papers. Sense compromís i sense donar-me les teues dades.",
+      "tools.lead": "Abans de telefonar-me, pots consultar el termini de l’impost i reunir els papers. Sense compromís i sense donar-me les teues dades.",
       "calc.t": "Fins quan tinc?",
-      "calc.d": "Posa la data de la defunció i et dic quins terminis tens per a l’impost de successions i els primers tràmits.",
+      "calc.d": "Posa la data de la defunció i et dic fins a quin dia tens per a presentar l’impost de successions.",
       "calc.label": "Data de la defunció",
-      "calc.empty": "Els teus terminis apareixeran ací.",
-      "calc.note": "Càlcul orientatiu. Si l’últim dia cau en cap de setmana o festiu, el termini passa al següent dia hàbil. El teu cas concret el revisem en la consulta.",
+      "calc.empty": "El teu termini apareixerà ací.",
+      "calc.note": "Càlcul orientatiu: sis mesos des de la defunció. Si l’últim dia cau en cap de setmana o festiu, el termini passa al següent dia hàbil. El teu cas concret el revisem en la consulta.",
       "calc.cta": "Vull que ho revises tu",
       "docs.t": "Què portar a la primera cita",
       "docs.d": "Marca el que ja tens. La llista es queda guardada en aquest dispositiu i la pots imprimir.",
@@ -249,27 +243,16 @@
       "docs.9": "Deutes pendents: préstecs, hipoteca o targetes",
       "docs.relax": "<strong>Et falta alguna cosa?</strong> No passa res. Porta el que tingues i la resta la demane jo.",
       "docs.print": "Imprimir la llista",
-      "dl.will.t": "Certificat d’últimes voluntats",
-      "dl.will.d": "Diu si hi ha testament i davant de quin notari es va signar.",
-      "dl.ext.t": "Últim dia per a demanar la pròrroga",
-      "dl.ext.d": "Allarga sis mesos més el termini de l’impost, amb interessos.",
-      "dl.isd.t": "Impost de successions i plusvàlua",
-      "dl.isd.d": "Fi del termini general de sis mesos per a presentar-los.",
-      "dl.isdx.t": "Termini amb pròrroga",
-      "dl.isdx.d": "Només si la vas demanar a temps.",
-      "st.from": "El podràs demanar des d’aquest dia",
-      "st.ready": "Ja el pots demanar",
+      "dl.isd.t": "Impost de successions",
+      "dl.isd.d": "Últim dia del termini general de sis mesos per a presentar-lo.",
       "st.left": "Queden {n} dies",
       "st.left1": "Queda 1 dia",
       "st.today": "Venç hui",
       "st.over": "Vençut",
-      "st.closed": "Ja no es pot demanar",
       "sum.ok": "Et queden <strong>{n} dies</strong> per a presentar l’impost.",
       "sum.ok1": "Et queda <strong>1 dia</strong> per a presentar l’impost.",
       "sum.today": "<strong>Hui</strong> és l’últim dia per a presentar l’impost.",
-      "sum.ext": " Encara estàs a temps de demanar la pròrroga.",
-      "sum.ext2": "El termini general ha passat. Si vas demanar la pròrroga, tens fins al <strong>{d}</strong>. Si no, encara pots presentar-lo amb recàrrec: com més prompte, menor.",
-      "sum.late": "Els terminis han vençut, però encara pots presentar-lo amb recàrrec. Com més prompte es faça, menor serà.",
+      "sum.late": "El termini general de sis mesos ja ha acabat. Conta’m el teu cas i veiem com presentar-lo com més prompte millor.",
       "sum.future": "La data no pot ser posterior a hui.",
       "docs.count": "{n} de {total} preparats"
   };
@@ -431,12 +414,12 @@
       "hero.role": "Lawyer",
       "hero.c3": "Reply within 24 h",
       "tools.title": "Two tools to <em>start with peace of mind</em>",
-      "tools.lead": "Before you call me, you can check your deadlines and gather your paperwork. No commitment, and no personal details needed.",
+      "tools.lead": "Before you call me, you can check your inheritance tax deadline and gather your paperwork. No commitment, and no personal details needed.",
       "calc.t": "How long do I have?",
-      "calc.d": "Enter the date of death and I’ll show you the deadlines for inheritance tax and the first formalities.",
+      "calc.d": "Enter the date of death and I’ll show you the last day to file inheritance tax.",
       "calc.label": "Date of death",
-      "calc.empty": "Your deadlines will appear here.",
-      "calc.note": "An estimate only. If the last day falls on a weekend or public holiday, the deadline moves to the next working day. We confirm your case at the consultation.",
+      "calc.empty": "Your deadline will appear here.",
+      "calc.note": "An estimate only: six months from the date of death. If the last day falls on a weekend or public holiday, the deadline moves to the next working day. We confirm your case at the consultation.",
       "calc.cta": "I’d like you to check it",
       "docs.t": "What to bring to our first meeting",
       "docs.d": "Tick what you already have. The list is saved on this device and you can print it.",
@@ -455,43 +438,38 @@
       "docs.9": "Outstanding debts: loans, mortgage or cards",
       "docs.relax": "<strong>Missing something?</strong> Don’t worry. Bring what you have and I’ll request the rest.",
       "docs.print": "Print the list",
-      "dl.will.t": "Certificate of last wills",
-      "dl.will.d": "Shows whether there is a will and before which notary it was signed.",
-      "dl.ext.t": "Last day to request an extension",
-      "dl.ext.d": "Extends the tax deadline by six more months, with interest.",
-      "dl.isd.t": "Inheritance tax and municipal capital gains tax",
-      "dl.isd.d": "End of the standard six-month period to file both.",
-      "dl.isdx.t": "Deadline with extension",
-      "dl.isdx.d": "Only if you requested it in time.",
-      "st.from": "You can request it from this day",
-      "st.ready": "You can request it now",
+      "dl.isd.t": "Inheritance tax",
+      "dl.isd.d": "Last day of the standard six-month period to file it.",
       "st.left": "{n} days left",
       "st.left1": "1 day left",
       "st.today": "Due today",
       "st.over": "Expired",
-      "st.closed": "No longer possible",
       "sum.ok": "You have <strong>{n} days</strong> left to file the tax.",
       "sum.ok1": "You have <strong>1 day</strong> left to file the tax.",
       "sum.today": "<strong>Today</strong> is the last day to file the tax.",
-      "sum.ext": " You can still request an extension.",
-      "sum.ext2": "The standard deadline has passed. If you requested an extension, you have until <strong>{d}</strong>. If not, you can still file with a surcharge: the sooner, the smaller.",
-      "sum.late": "The deadlines have passed, but you can still file with a surcharge. The sooner it is done, the smaller it will be.",
+      "sum.late": "The standard six-month deadline has passed. Tell me about your case and we’ll look at how to file it as soon as possible.",
       "sum.future": "The date cannot be later than today.",
-      "docs.count": "{n} of {total} ready"
+      "docs.count": "{n} of {total} ready",
+      "gcal.btn": "See available times and book",
+      "gcal.note": "Google Calendar opens in a new tab."
   };
 
 
-  Object.assign(extra.es, {"new.time": "2. Elige la hora que prefieres", "new.date": "Abrir calendario", "new.dateHelp": "Selecciona la fecha o escribe el día, mes y año.", "new.facade": "Fotografía del local con su rotulación anterior. Ahora, Cerdá y Burches.", "new.pick": "Selecciona un día y una hora. Es una solicitud, pendiente de confirmación.", "new.request": "Tu preferencia: {date} · {time}", "new.hour": "Elige una hora para completar tu preferencia."});
-  Object.assign(VA, {"new.time": "2. Tria l’hora que prefereixes", "new.date": "Obrir calendari", "new.dateHelp": "Selecciona la data o escriu el dia, mes i any.", "new.facade": "Fotografia del local amb la retolació anterior. Ara, Cerdá y Burches.", "new.pick": "Selecciona un dia i una hora. És una sol·licitud pendent de confirmació.", "new.request": "La teua preferència: {date} · {time}", "new.hour": "Tria una hora per a completar la teua preferència."});
-  Object.assign(EN, {"new.time": "2. Choose your preferred time", "new.date": "Open calendar", "new.dateHelp": "Select the date or type the day, month and year.", "new.facade": "Office photograph with the previous signage. Now Cerdá y Burches.", "new.pick": "Choose a day and time. This is a request, subject to confirmation.", "new.request": "Your preference: {date} · {time}", "new.hour": "Choose a time to complete your preference."});
-  VA['about.p2'] = 'Porte cada cas jo mateixa, de principi a fi. A Cerdá y Burches compartisc despatx amb Pau, de Burches Consulting, que ofereix assessorament fiscal, laboral i comptable. Jo m’encarregue de la teua consulta jurídica sobre herències i successions.';
-  EN['about.p2'] = 'I handle every case myself, from start to finish. At Cerdá y Burches I share an office with Pau, from Burches Consulting, who offers tax, employment and accounting advice. I handle your legal consultation on inheritance and succession.';
+  Object.assign(extra.es, {"new.time": "2. Elige la hora que prefieres", "new.date": "Abrir calendario", "new.dateHelp": "Selecciona la fecha o escribe el día, mes y año.", "new.facade": "Despacho Cerdá y Burchés, en la Plaça Espanyoleto, 2 de Xàtiva.", "new.pick": "Selecciona un día y una hora. Es una solicitud, pendiente de confirmación.", "new.request": "Tu preferencia: {date} · {time}", "new.hour": "Elige una hora para completar tu preferencia."});
+  Object.assign(VA, {"new.time": "2. Tria l’hora que prefereixes", "new.date": "Obrir calendari", "new.dateHelp": "Selecciona la data o escriu el dia, mes i any.", "new.facade": "Despatx Cerdá y Burchés, a la plaça de l’Espanyoleto, 2 de Xàtiva.", "new.pick": "Selecciona un dia i una hora. És una sol·licitud pendent de confirmació.", "new.request": "La teua preferència: {date} · {time}", "new.hour": "Tria una hora per a completar la teua preferència."});
+  Object.assign(EN, {"new.time": "2. Choose your preferred time", "new.date": "Open calendar", "new.dateHelp": "Select the date or type the day, month and year.", "new.facade": "The Cerdá y Burchés office, at Plaça Espanyoleto 2, Xàtiva.", "new.pick": "Choose a day and time. This is a request, subject to confirmation.", "new.request": "Your preference: {date} · {time}", "new.hour": "Choose a time to complete your preference."});
+  VA['about.p2'] = 'Porte cada cas jo mateixa, de principi a fi. A Cerdá y Burchés compartisc despatx amb Pau, de Burches Consulting, que ofereix assessorament fiscal, laboral i comptable. Jo m’encarregue de la teua consulta jurídica sobre herències i successions.';
+  EN['about.p2'] = 'I handle every case myself, from start to finish. At Cerdá y Burchés I share an office with Pau, from Burches Consulting, who offers tax, employment and accounting advice. I handle your legal consultation on inheritance and succession.';
   Object.assign(extra.es, {"hero.lead": "Te acompaño con los trámites de tu herencia, los impuestos y el reparto. Te explico tus opciones con claridad para que sepas qué hacer y puedas decidir con calma.", "hero.lead2": "Atención en Xàtiva y a distancia, con cita previa.", "about.p1": "Soy Nuria Cerdá, abogada en Xàtiva desde 2020. Me dedico a las herencias porque detrás de cada una hay una familia que necesita tiempo, claridad y cuidado.", "about.p2": "Llevo personalmente tu caso. Me cuentas tu situación, revisamos la documentación y te explico los siguientes pasos sin tecnicismos.", "about.p3": "Antes de empezar el trabajo, acordamos su alcance y el presupuesto por escrito.", "office.reference": "Comparto despacho con Pau, de Burches Consulting, que ofrece asesoramiento fiscal, laboral y contable. Yo atiendo las consultas jurídicas sobre herencias y sucesiones."});
   Object.assign(VA, {"hero.lead": "T’acompanye amb els tràmits de la teua herència, els impostos i el repartiment. T’explique les opcions amb claredat perquè sàpies què fer i pugues decidir amb calma.", "hero.lead2": "Atenció a Xàtiva i a distància, amb cita prèvia.", "about.p1": "Soc Nuria Cerdá, advocada a Xàtiva des de 2020. Em dedique a les herències perquè darrere de cada una hi ha una família que necessita temps, claredat i cura.", "about.p2": "Porte personalment el teu cas. Em contes la teua situació, revisem la documentació i t’explique els passos següents sense tecnicismes.", "about.p3": "Abans de començar el treball, acordem l’abast i el pressupost per escrit.", "office.reference": "Compartisc despatx amb Pau, de Burches Consulting, que ofereix assessorament fiscal, laboral i comptable. Jo atenc les consultes jurídiques sobre herències i successions."});
   Object.assign(EN, {"hero.lead": "I help you with inheritance formalities, taxes and dividing the estate. I explain your options clearly so you know what to do and can take time to decide.", "hero.lead2": "Appointments in Xàtiva and remotely.", "about.p1": "I am Nuria Cerdá, a lawyer in Xàtiva since 2020. I focus on inheritance because behind every case is a family that needs time, clarity and care.", "about.p2": "I handle your case personally. You tell me about your situation, we review the documents and I explain the next steps in plain language.", "about.p3": "We agree on the scope of work and a written quote before work begins.", "office.reference": "I share an office with Pau, from Burches Consulting, who offers tax, employment and accounting advice. I handle legal consultations on inheritance and succession."});
   Object.assign(extra.es, {"hero.t1": "Tu herencia,", "hero.t2": "con las cosas claras.", "hero.lead": "No necesitas saber de trámites para empezar. Me cuentas tu situación y te ayudo a entender qué hacer con tu herencia.", "hero.lead2": "Nuria Cerdá · Herencias y sucesiones en Xàtiva.", "cta.talk": "Pedir mi primera cita", "hero.note": "«Te escucho y te explico el siguiente paso.»", "about.title": "Una abogada que <em>te acompaña</em>", "about.p1": "Soy Nuria Cerdá, abogada en Xàtiva desde 2020. Llevo personalmente tu caso, de principio a fin.", "about.p2": "Te explico tus opciones sin tecnicismos y acordamos el trabajo y el presupuesto por escrito antes de empezar.", "about.p3": "Puedes consultar en el despacho o a distancia.", "services.title": "¿Cómo puedo <em>ayudarte?</em>", "services.intro": "Podemos empezar por la duda que tienes hoy.", "s1.d": "Te ayudo a ordenar los trámites y gestionar la herencia.", "s2.d": "Revisamos cómo dejar tus decisiones por escrito.", "s3.d": "Estudiamos las opciones para el reparto y buscamos un acuerdo.", "method.title": "Empezar es <em>sencillo</em>", "method.lead": "Estos son los primeros pasos.", "m1c": "Me cuentas tu situación y revisamos lo que necesitas.", "m2t": "Presupuesto por escrito", "m2c": "Acordamos qué trabajo necesitas y su precio.", "m3c": "Coordino los trámites y te informo de los avances.", "m4c": "Te acompaño hasta completar el trabajo acordado.", "faq.title": "Antes de <em>pedir cita</em>", "faq.lead": "No necesitas llegar con todo resuelto.", "book.title": "Pide tu <em>primera cita</em>", "book.lead": "Indica el día y la hora que prefieres. Te confirmaré la disponibilidad y el precio de la consulta.", "book.note": "Es una solicitud de cita. La hora queda pendiente de confirmación.", "q6": "¿La primera consulta tiene coste?", "a6": "Sí. Te indicaré su precio al confirmar la cita, antes de reunirnos. El trabajo posterior se presupuesta por escrito.", "conversion.documents": "¿Necesito tener todos los documentos?", "conversion.documentsAnswer": "No. Trae lo que tengas y revisamos juntos qué falta.", "conversion.optional": "Añadir detalles (opcional)", "conversion.tools": "Ver calculadora de plazos y lista de documentos", "conversion.back": "Volver a la web"});
   Object.assign(VA, {"hero.t1": "La teua herència,", "hero.t2": "amb les coses clares.", "hero.lead": "No necessites saber de tràmits per a començar. Em contes la teua situació i t’ajude a entendre què fer amb la teua herència.", "hero.lead2": "Nuria Cerdá · Herències i successions a Xàtiva.", "cta.talk": "Demanar la meua primera cita", "hero.note": "«T’escolte i t’explique el pas següent.»", "about.title": "Una advocada que <em>t’acompanya</em>", "about.p1": "Soc Nuria Cerdá, advocada a Xàtiva des de 2020. Porte personalment el teu cas, de principi a fi.", "about.p2": "T’explique les opcions sense tecnicismes i acordem el treball i el pressupost per escrit abans de començar.", "about.p3": "Pots consultar al despatx o a distància.", "services.title": "Com puc <em>ajudar-te?</em>", "services.intro": "Podem començar pel dubte que tens hui.", "s1.d": "T’ajude a ordenar els tràmits i gestionar l’herència.", "s2.d": "Revisem com deixar les teues decisions per escrit.", "s3.d": "Estudiem les opcions per al repartiment i busquem un acord.", "method.title": "Començar és <em>senzill</em>", "method.lead": "Estos són els primers passos.", "m1c": "Em contes la teua situació i revisem què necessites.", "m2t": "Pressupost per escrit", "m2c": "Acordem quin treball necessites i el preu.", "m3c": "Coordine els tràmits i t’informe dels avanços.", "m4c": "T’acompanye fins a completar el treball acordat.", "faq.title": "Abans de <em>demanar cita</em>", "faq.lead": "No necessites arribar amb tot resolt.", "book.title": "Demana la teua <em>primera cita</em>", "book.lead": "Indica el dia i l’hora que prefereixes. Et confirmaré la disponibilitat i el preu de la consulta.", "book.note": "És una sol·licitud de cita. L’hora queda pendent de confirmació.", "q6": "La primera consulta té cost?", "a6": "Sí. T’indicaré el preu en confirmar la cita, abans de reunir-nos. El treball posterior es pressuposta per escrit.", "conversion.documents": "Necessite tindre tots els documents?", "conversion.documentsAnswer": "No. Porta el que tingues i revisem junts què falta.", "conversion.optional": "Afegir detalls (opcional)", "conversion.tools": "Veure calculadora de terminis i llista de documents", "conversion.back": "Tornar a la web"});
   Object.assign(EN, {"hero.t1": "Your inheritance,", "hero.t2": "clearly explained.", "hero.lead": "You do not need to understand the paperwork to get started. Tell me about your situation and I will help you understand your next steps.", "hero.lead2": "Nuria Cerdá · Inheritance and succession in Xàtiva.", "cta.talk": "Request my first appointment", "hero.note": "“I listen and explain the next step.”", "about.title": "A lawyer <em>by your side</em>", "about.p1": "I am Nuria Cerdá, a lawyer in Xàtiva since 2020. I handle your case personally, from start to finish.", "about.p2": "I explain your options in plain language. We agree on the work and a written quote before starting.", "about.p3": "Consultations at the office or remotely.", "services.title": "How can I <em>help?</em>", "services.intro": "We can start with the question you have today.", "s1.d": "I help organise the formalities and manage the inheritance.", "s2.d": "We review how to put your wishes in writing.", "s3.d": "We review the options for dividing the estate and seek agreement.", "method.title": "Getting started <em>is simple</em>", "method.lead": "These are the first steps.", "m1c": "You explain your situation and we review what you need.", "m2t": "A written quote", "m2c": "We agree on the work you need and the fee.", "m3c": "I coordinate the formalities and keep you informed.", "m4c": "I support you until the agreed work is complete.", "faq.title": "Before you <em>request an appointment</em>", "faq.lead": "You do not need to have everything sorted out.", "book.title": "Request your <em>first appointment</em>", "book.lead": "Choose your preferred day and time. I will confirm availability and the consultation fee.", "book.note": "This is an appointment request. The time is subject to confirmation.", "q6": "Is there a fee for the first consultation?", "a6": "Yes. I will tell you the fee when confirming the appointment, before we meet. Further work is quoted in writing.", "conversion.documents": "Do I need all the documents?", "conversion.documentsAnswer": "No. Bring what you have and we will check what is missing.", "conversion.optional": "Add details (optional)", "conversion.tools": "View the deadline calculator and document checklist", "conversion.back": "Back to the website"});
+  // Textos orientados a pedir cita (diciembre de 2026)
+  Object.assign(extra.es, {"hero.lead2": "En el despacho de Xàtiva o a distancia, siempre con cita previa.", "cta.consult": "Pedir mi primera cita", "card.btn": "Consultar mi caso", "book.lead": "Elige el día y la hora que prefieras. Te respondo en un máximo de 24 horas para confirmar la cita y el precio de la consulta.", "conversion.tools": "Consultar el plazo del impuesto y la lista de documentos"});
+  Object.assign(VA, {"hero.lead2": "Al despatx de Xàtiva o a distància, sempre amb cita prèvia.", "cta.consult": "Demanar la meua primera cita", "card.btn": "Consultar el meu cas", "book.lead": "Tria el dia i l’hora que prefereixes. Et responc en un màxim de 24 hores per a confirmar la cita i el preu de la consulta.", "conv.reassure": "Demanar cita no et compromet a res: abans de reunir-nos et confirme el preu de la consulta. Tot el que em contes està protegit pel secret professional.", "conversion.tools": "Consultar el termini de l’impost i la llista de documents"});
+  Object.assign(EN, {"hero.lead2": "At the Xàtiva office or remotely, always by appointment.", "cta.consult": "Request my first appointment", "card.btn": "Ask about my case", "book.lead": "Choose the day and time that suit you. I reply within 24 hours at most to confirm the appointment and the consultation fee.", "conv.reassure": "Requesting an appointment commits you to nothing: I confirm the consultation fee before we meet. Everything you tell me is protected by professional confidentiality.", "conversion.tools": "Check the inheritance tax deadline and the document checklist"});
   const es = {};
   document.querySelectorAll('[data-i18n]').forEach((el) => { es[el.dataset.i18n] = el.textContent; });
   document.querySelectorAll('[data-i18n-html]').forEach((el) => { es[el.dataset.i18nHtml] = el.innerHTML; });
@@ -570,6 +548,16 @@
   });
 
   /* ---------------------------------------------------------
+     Reserva en línea con Google Calendar: solo aparece si hay
+     un enlace https válido en BOOKING_URL.
+     --------------------------------------------------------- */
+  const bookingOnline = document.querySelector('[data-booking-online]');
+  if (bookingOnline && /^https:\/\/\S+$/.test(BOOKING_URL)) {
+    bookingOnline.querySelector('[data-booking-link]').href = BOOKING_URL;
+    bookingOnline.hidden = false;
+  }
+
+  /* ---------------------------------------------------------
      Mapa del despacho: no se conecta con Google hasta que se pulsa
      (así lo explica la política de cookies).
      --------------------------------------------------------- */
@@ -598,7 +586,7 @@
   const bookingEnd = new Date(today); bookingEnd.setFullYear(bookingEnd.getFullYear() + 1);
   let selectedDate = null;
   let selectedTime = null;
-  const sameDay = (a, b) => a && b && a.getTime() === b.getTime();
+  const sameDay = (a, b) => !!(a && b && a.getTime() === b.getTime());
 
   // Festivos de la Comunitat Valenciana (DOGV) y locales de Xàtiva.
   // Hay que añadir los de cada año nuevo; los locales de 2027 aún no están publicados.
@@ -810,11 +798,6 @@
     while (isWeekend(r)) r.setDate(r.getDate() + 1);
     return r;
   }
-  function addWorkdays(d, n) {
-    const r = new Date(d);
-    while (n > 0) { r.setDate(r.getDate() + 1); if (!isWeekend(r)) n--; }
-    return r;
-  }
   const daysTo = (d) => Math.round((d - today) / 86400000);
   const longDate = (d) => new Intl.DateTimeFormat(locale(), { day: 'numeric', month: 'long', year: 'numeric' }).format(d);
   const leftText = (n) => (n === 0 ? t('st.today') : n === 1 ? t('st.left1') : fill(t('st.left'), { n }));
@@ -838,40 +821,19 @@
     }
     deathDate = death;
 
-    const items = [
-      { key: 'will', date: addWorkdays(death, 15), from: true },
-      { key: 'ext', date: nextWorkday(addMonths(death, 5)), closed: true },
-      { key: 'isd', date: nextWorkday(addMonths(death, 6)) },
-      { key: 'isdx', date: nextWorkday(addMonths(death, 12)) }
-    ];
-    const [, ext, isd, isdx] = items.map((it) => daysTo(it.date));
-
-    let sum;
-    let late = false;
-    if (isd >= 0) {
-      sum = isd === 0 ? t('sum.today') : isd === 1 ? t('sum.ok1') : fill(t('sum.ok'), { n: isd });
-      if (ext >= 0) sum += t('sum.ext');
-    } else if (isdx >= 0) {
-      sum = fill(t('sum.ext2'), { d: longDate(items[3].date) });
-      late = true;
-    } else {
-      sum = t('sum.late');
-      late = true;
-    }
+    // Un único plazo: impuesto de sucesiones, seis meses desde el fallecimiento
+    // (art. 67 del Reglamento del ISD); si acaba en día inhábil, pasa al siguiente hábil.
+    const items = [{ key: 'isd', date: nextWorkday(addMonths(death, 6)) }];
+    const isd = daysTo(items[0].date);
+    const late = isd < 0;
+    const sum = late ? t('sum.late') : isd === 0 ? t('sum.today') : isd === 1 ? t('sum.ok1') : fill(t('sum.ok'), { n: isd });
 
     const loc = locale();
     const mon = new Intl.DateTimeFormat(loc, { month: 'short' });
     const rows = items.map((it, i) => {
       const n = daysTo(it.date);
-      let cls = '';
-      let st;
-      if (it.from) {
-        if (n <= 0) { cls = 'is-ready'; st = t('st.ready'); } else st = t('st.from');
-      } else if (n < 0) {
-        cls = 'is-past is-late'; st = t(it.closed ? 'st.closed' : 'st.over');
-      } else {
-        cls = n <= 30 ? 'is-soon' : ''; st = leftText(n);
-      }
+      const cls = n < 0 ? 'is-past is-late' : n <= 30 ? 'is-soon' : '';
+      const st = n < 0 ? t('st.over') : leftText(n);
       const month = mon.format(it.date).replace('.', '').replace(/^de /, '');
       return `<li class="dl ${cls}" style="--i:${i + 1}">
         <time class="dl-date" datetime="${toISO(it.date)}" title="${longDate(it.date)}"><b>${it.date.getDate()}</b><span>${month} ${it.date.getFullYear()}</span></time>
@@ -889,7 +851,7 @@
     // "Quiero que lo revises tú" deja preparado el formulario de cita
     dlCta.addEventListener('click', () => {
       const sel = document.getElementById('b-topic');
-      if (sel) sel.value = 'Impuesto de sucesiones';
+      if (sel) sel.value = 'Herencias y sucesiones';
       const msg = document.getElementById('b-msg');
       if (msg && !msg.value.trim() && deathDate) msg.value = `${t('calc.label')}: ${longDate(deathDate)}`;
     });
