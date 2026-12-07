@@ -1,9 +1,9 @@
 # Nuria Cerdá Abogada — Bitácora de pendientes
 
-Actualizado: 6 de diciembre de 2026.
+Actualizado: 7 de diciembre de 2026.
 
-Web provisional: https://josemidev1-code.github.io/PAGINAWEBNURIA/
-Dominio objetivo: `nuriacerdaabogada.com`.
+Web publicada: https://nuriacerdaabogada.es (GitHub Pages, HTTPS activo). Dominio `.es` registrado en DonDominio el 7/12/2026; caduca el 7/12/2027.
+Google Search Console: propiedad de dominio verificada por DNS (TXT en DonDominio, no borrarlo), sitemap enviado e indexación solicitada para `/` y `/ayudas.html`. Cuenta: la de Josemi; falta añadir a Nuria como propietaria.
 
 ## 1. Web — prioridad inmediata
 
@@ -38,8 +38,18 @@ Dominio objetivo: `nuriacerdaabogada.com`.
 - [ ] Recopilar enlaces, fechas, capturas y pruebas del cambio de sociedad/actividad, sin divulgar información confidencial de clientes.
 - [ ] Contactar con soporte de Google Business Profile para solicitar revisión de las reseñas que no correspondan al negocio actual, siguiendo sus políticas. No solicitar eliminación únicamente por ser negativas; Google decide si procede retirarlas o desvincularlas.
 - [ ] Revisar nombre, información, cita previa y fotos actuales de la ficha.
+- [ ] La ficha «Nuria Cerdá Abogada» ya existe (4,1 ★, 23 opiniones): NO crear otra. Cambiar el sitio web de `josemidev1-code.github.io` a `https://nuriacerdaabogada.es`.
+- [ ] Quitar el horario «abre a las 9» de la ficha: la atención es solo con cita previa.
+- [ ] Pedir reseñas a clientes actuales de Nuria (enlace «Pedir reseñas» de la ficha).
 
 Soporte: https://support.google.com/business/gethelp
+
+## 4. Dominio y SEO
+
+- [ ] En DonDominio: poner a Nuria como titular del dominio y activar la renovación automática.
+- [ ] Añadir a Nuria como propietaria en Search Console (Ajustes › Usuarios y permisos).
+- [ ] Revisar Search Console dentro de 1-2 semanas (páginas indexadas, búsquedas).
+- [ ] Contenido: añadir artículos/preguntas reales sobre herencias en Xàtiva redactados o revisados por Nuria.
 
 ## Próxima sesión
 
